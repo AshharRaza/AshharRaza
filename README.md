@@ -1,5 +1,12 @@
+
+
 <h1 align="center">👋 Hi, I'm Md. Ashhar Raza Siddiqui</h1>
-<h3 align="center">🚀 Full Stack Developer | MERN | Generative AI | LangChain Enthusiast</h3>
+<h3 align="center">🚀 Full Stack Developer | MERN | Generative AI | LangChain | LangGraph</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mysql,mongodb,langchain,langgraph,git,github" />
+</p>
+
 
 ---
 
@@ -11,7 +18,7 @@ I love combining **Frontend creativity with Backend logic** to deliver seamless 
 - 🤖 Integrated **Generative AI** and **LangChain** to automate real-world workflows  
 - ⚙️ Strong in **RESTful APIs, JWT/OAuth authentication, and version control (Git/GitHub)**  
 - 📈 Improved platform responsiveness and engagement by **40%** through AI-driven design  
-- 🌱 Currently exploring **Next.js, Tailwind CSS, and AI Agent Integration**  
+- 🌱 Currently exploring ** Tailwind CSS, and AI Agent Integration**  
 - 🎯 Goal: To create **intelligent, user-centric web applications** that solve real-world problems  
 
 ---
